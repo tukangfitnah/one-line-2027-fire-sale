@@ -32,6 +32,8 @@ RUNNING IT: this file writes exactly that sentence to
 network calls, uses no clock and no randomness, so the output is
 byte-identical on every run. The call was chosen when this file was
 written; a run only copies it out.
+Verdict date is July 2027 — the call stands or falls on the Binance
+BTC/USDT tape by then, no reinterpretation allowed.
 """
 
 import os
